@@ -1,0 +1,29 @@
+# Virtual environment
+.venv/
+
+# Cache folder - keep structure
+cache/*
+!cache/.gitkeep
+
+# Checkpoints folder - keep structure
+checkpoints/*
+!checkpoints/.gitkeep
+
+# Logs folder - keep structure
+logs/*
+!logs/.gitkeep
+
+# Montages folder - keep structure
+montages/*
+!montages/.gitkeep
+
+# Results folder - keep structure
+results/*
+!results/.gitkeep
+
+# Ignore results directories completely
+results_n150_m5_v2/
+results_n60_m5_v1/
+
+# Ignore archive folder completely
+runs_archive/
